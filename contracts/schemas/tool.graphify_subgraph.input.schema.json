@@ -1,0 +1,27 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "anchor": {
+      "title": "Anchor",
+      "type": "string"
+    },
+    "depth": {
+      "default": 2,
+      "maximum": 2,
+      "minimum": 0,
+      "title": "Depth",
+      "type": "integer"
+    },
+    "tenant_id": {
+      "pattern": "^[A-Za-z0-9_-]{1,64}$",
+      "title": "Tenant Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "anchor",
+    "tenant_id"
+  ],
+  "title": "GraphifyIn",
+  "type": "object"
+}

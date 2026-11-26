@@ -1,0 +1,57 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "args": {
+      "additionalProperties": true,
+      "title": "Args",
+      "type": "object"
+    },
+    "idempotency_key": {
+      "format": "uuid",
+      "title": "Idempotency Key",
+      "type": "string"
+    },
+    "role": {
+      "title": "Role",
+      "type": "string"
+    },
+    "tenant_id": {
+      "pattern": "^[A-Za-z0-9_-]{1,64}$",
+      "title": "Tenant Id",
+      "type": "string"
+    },
+    "tier": {
+      "enum": [
+        "TIER_1_READ",
+        "TIER_2_COMPUTE",
+        "TIER_3_MUTATE"
+      ],
+      "title": "Tier",
+      "type": "string"
+    },
+    "tool_name": {
+      "title": "Tool Name",
+      "type": "string"
+    },
+    "trace_id": {
+      "title": "Trace Id",
+      "type": "string"
+    },
+    "user_id": {
+      "title": "User Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "tool_name",
+    "args",
+    "tier",
+    "idempotency_key",
+    "tenant_id",
+    "user_id",
+    "role",
+    "trace_id"
+  ],
+  "title": "ToolCall",
+  "type": "object"
+}

@@ -1,0 +1,28 @@
+# Alert triggers from the incident runbook (design.md §20). Metric names come from
+# observability/metrics.py; the exported names (unit "ms" -> _milliseconds) have NOT been checked
+# against a running collector (no Docker access when this was written).
+groups:
+  - name: unreliable-assistant
+    rules:
+      - alert: LatencyBreach
+        # runbook: p95 e2e > 550 ms for 30 s -> aggressive semantic cache; top_k 50 -> 25
+        expr: histogram_quantile(0.95, sum(rate(ua_request_duration_milliseconds_bucket[1m])) by (le)) > 550
+        for: 30s
+        labels: {severity: page}
+        annotations: {summary: "p95 end-to-end latency above 550 ms", runbook: "design.md section 20"}
+      - alert: HallucinationSurge
+        # runbook: RAGAS faithfulness < 0.90 over 5 min -> cutoff 0.42 -> 0.55; strict extractive mode
+        expr: >
+          sum(rate(ua_faithfulness_sum{source="ragas"}[5m]))
+          / sum(rate(ua_faithfulness_count{source="ragas"}[5m])) < 0.90
+        for: 1m
+        labels: {severity: page}
+        annotations: {summary: "RAGAS faithfulness below 0.90 (5 min window)", runbook: "design.md section 20"}
+      - alert: McpServerHang
+        # runbook: JSON-RPC timeout > 150 ms on more than 1% of calls -> trip bulkhead; restart worker
+        expr: >
+          sum(rate(ua_tool_calls_total{outcome="timeout"}[5m]))
+          / sum(rate(ua_tool_calls_total[5m])) > 0.01
+        for: 1m
+        labels: {severity: page}
+        annotations: {summary: "More than 1% of MCP calls time out", runbook: "design.md section 20"}

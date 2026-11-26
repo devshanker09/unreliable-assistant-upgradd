@@ -1,0 +1,56 @@
+{
+  "$defs": {
+    "ErrorCode": {
+      "enum": [
+        "E_SCHEMA",
+        "E_RBAC",
+        "E_IDEMPOTENT_REPLAY",
+        "E_INJECTION",
+        "E_PII_FAIL",
+        "E_MCP_TIMEOUT",
+        "E_BREAKER_OPEN",
+        "E_APPROVAL_PENDING",
+        "E_ABSTAIN",
+        "E_LLM_UPSTREAM",
+        "E_INTERNAL"
+      ],
+      "title": "ErrorCode",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Body of every error response. Never carries stack traces, secrets or document text.",
+  "properties": {
+    "code": {
+      "$ref": "#/$defs/ErrorCode"
+    },
+    "message": {
+      "maxLength": 500,
+      "title": "Message",
+      "type": "string"
+    },
+    "request_id": {
+      "title": "Request Id",
+      "type": "string"
+    },
+    "tenant_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Tenant Id"
+    }
+  },
+  "required": [
+    "code",
+    "message",
+    "request_id"
+  ],
+  "title": "ErrorResponse",
+  "type": "object"
+}

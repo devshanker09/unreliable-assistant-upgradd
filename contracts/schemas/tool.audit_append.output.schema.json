@@ -1,0 +1,59 @@
+{
+  "$defs": {
+    "AuditEvent": {
+      "additionalProperties": false,
+      "properties": {
+        "event_type": {
+          "title": "Event Type",
+          "type": "string"
+        },
+        "hash": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Hash",
+          "type": "string"
+        },
+        "payload_digest": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Payload Digest",
+          "type": "string"
+        },
+        "prev_hash": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Prev Hash",
+          "type": "string"
+        },
+        "seq": {
+          "minimum": 0,
+          "title": "Seq",
+          "type": "integer"
+        },
+        "tenant_id": {
+          "pattern": "^[A-Za-z0-9_-]{1,64}$",
+          "title": "Tenant Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "seq",
+        "tenant_id",
+        "event_type",
+        "payload_digest",
+        "prev_hash",
+        "hash"
+      ],
+      "title": "AuditEvent",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "event": {
+      "$ref": "#/$defs/AuditEvent"
+    }
+  },
+  "required": [
+    "event"
+  ],
+  "title": "AuditAppendOut",
+  "type": "object"
+}

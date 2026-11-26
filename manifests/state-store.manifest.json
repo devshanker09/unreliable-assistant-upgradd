@@ -1,0 +1,86 @@
+{
+  "artifacts": [
+    {
+      "path": "mcp_servers/state_store/server.py",
+      "sha256": "f68eea0d6c59458440913f75b772d55a5984bd33b9e9dad237ec68636ca0b9d0"
+    },
+    {
+      "path": "mcp_servers/state_store/manifest.py",
+      "sha256": "b7766a0dfbb01efde10e6d5904a89775627792bc9036901e022fc55b67c3754b"
+    },
+    {
+      "path": "mcp_servers/manifest_core.py",
+      "sha256": "76b7aa0ee890dfb50533722ebddee38a181ff0a7edde52457b3284dc035c2524"
+    },
+    {
+      "path": "contracts/tools.py",
+      "sha256": "a57237fb6cd6886fee9b04910c4a9910cfd1c422cc6be7cec92f2b779adb3701"
+    },
+    {
+      "path": "state/audit.py",
+      "sha256": "0fcac5db2aa7a195d2969c19de357b36b5109e0323261337d6d2bfe4ce8055b6"
+    },
+    {
+      "path": "state/facts.py",
+      "sha256": "4c2d6bed7b057971f0978b0ef29edc4062aec1abc7f2547189c22553231e4fa2"
+    },
+    {
+      "path": "state/approvals.py",
+      "sha256": "7223d9a316f5fb52157313955520e7c169f36c9f00d12de189df5019b7f932bc"
+    },
+    {
+      "path": "state/db.py",
+      "sha256": "663ebab7281721a33bdf5b2532b18d563c3cc891f0522d412a6e918601ec593f"
+    },
+    {
+      "path": "state/guards.py",
+      "sha256": "5a8461f206f83865200d6d66f694b97499728c72ec5cf8a836d5e7313df0b60d"
+    },
+    {
+      "path": "state/keys.py",
+      "sha256": "69e925ebde5c8adcd493d0a090a88bcd51aa30b5c3cb203c6769e71158332068"
+    },
+    {
+      "path": "state/canonical.py",
+      "sha256": "57f4a5f9b3b9c022ad56a56fb3ac2b2049fd758cd3b3cf911f591e8be85d3ebf"
+    }
+  ],
+  "entrypoint": "mcp_servers/state_store/server.py",
+  "expires_at": "2027-02-16T06:55:27+00:00",
+  "issued_at": "2026-11-18T06:55:27+00:00",
+  "key_id": "dev-2026-11",
+  "manifest_version": 1,
+  "min_version_counter": 1,
+  "server_name": "state-store",
+  "server_version": "0.3.0",
+  "signature": "A2wWQWaR+bPCkRKl2H9+fCnR310GJiW+UfHU6OEGP4pk1ti1dUbPCcLOsG9KV2uYsMKUfemofJLU1LV0mm2RDw==",
+  "tenant_scoped": true,
+  "tools": [
+    {
+      "input_schema_sha256": "6acc2f09132e9e35b22f86e4eb1fb46504576e7ba49cbd16eaf09c6b4567fd61",
+      "name": "session_facts_get",
+      "tier": "TIER_1_READ"
+    },
+    {
+      "input_schema_sha256": "345eb6878af4aaf3cbbdbea0eeda53811a41811c8f3d582cb67114c70b37133b",
+      "name": "session_facts_put",
+      "tier": "TIER_2_COMPUTE"
+    },
+    {
+      "input_schema_sha256": "cd962eb17e3e2bcb15b52e799db66b1f33b8b53d663c3507f4e7053006cadaeb",
+      "name": "audit_append",
+      "tier": "TIER_2_COMPUTE"
+    },
+    {
+      "input_schema_sha256": "0275a2ca4edcfb598d21a91333232288ddc9075f4eeab85d53e22ecf8f562580",
+      "name": "approval_create",
+      "tier": "TIER_2_COMPUTE"
+    },
+    {
+      "input_schema_sha256": "39481b9f699b2ea674bbe94d5865452592b92cb2fec3adb097a4283674cd0c4f",
+      "name": "approval_get",
+      "tier": "TIER_1_READ"
+    }
+  ],
+  "transport": "streamable-http"
+}

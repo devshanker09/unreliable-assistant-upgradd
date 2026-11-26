@@ -1,0 +1,86 @@
+{
+  "artifacts": [
+    {
+      "path": "mcp_servers/rag_server.py",
+      "sha256": "9495ccfbd70b6430dac24c75067a0ce1c842afa30bee2fd4794e9bb337a5f2b3"
+    },
+    {
+      "path": "mcp_servers/rag_manifest.py",
+      "sha256": "df92cea16477927b3cb9a986983a75757642aa9cfe648cca77d47bf007a92c5a"
+    },
+    {
+      "path": "mcp_servers/manifest_core.py",
+      "sha256": "76b7aa0ee890dfb50533722ebddee38a181ff0a7edde52457b3284dc035c2524"
+    },
+    {
+      "path": "contracts/tools.py",
+      "sha256": "a57237fb6cd6886fee9b04910c4a9910cfd1c422cc6be7cec92f2b779adb3701"
+    },
+    {
+      "path": "models.lock.json",
+      "sha256": "4c818ba33042bcecc5778fc0bd219f80643a19df1c1b0a70863554ec0aa34fd0"
+    },
+    {
+      "path": "retrieval/abstain.py",
+      "sha256": "6e4e3b762cef290f7cd515bea77cc26fdb612bfdf7db243ff650871ee947dc38"
+    },
+    {
+      "path": "retrieval/bm25.py",
+      "sha256": "9c0cf6613ddba68fa185a9bf958b5b50c223372fe972646defe56a5c1a99cd05"
+    },
+    {
+      "path": "retrieval/chunking.py",
+      "sha256": "81d04d1a15698be5d41bbae97c8fe7d06836b459a3303cc973561d2455076c9b"
+    },
+    {
+      "path": "retrieval/index.py",
+      "sha256": "fb2a342f3c20c182a518e7e3dc7fcb6a2a011d92033efb462e6b08d0ffd31c22"
+    },
+    {
+      "path": "retrieval/model_fetch.py",
+      "sha256": "4cd9556ef374553a58af912b2fe6d10769f886302299d486566ce2bca4fbedbe"
+    },
+    {
+      "path": "retrieval/models_onnx.py",
+      "sha256": "f3f2777c2190f307b686fb2495d79a71c5106078b721c4cb7d481f6459f34739"
+    },
+    {
+      "path": "retrieval/pipeline.py",
+      "sha256": "89d500d0f1357b33d1424ab995d954de440586f0115a407e3a3f2db9d96490c9"
+    },
+    {
+      "path": "retrieval/rrf.py",
+      "sha256": "1aa12f237c52af25fcab2f5dc4508ff8d695e5182a4a67348699026b13f2c4da"
+    },
+    {
+      "path": "retrieval/shards.py",
+      "sha256": "04a938e06b7c6e58853bf07ab87bedf39c53330fd1b355b4a78720346ad2aaa4"
+    },
+    {
+      "path": "retrieval/text.py",
+      "sha256": "cf326c4bf01b187ce702a5398a59a69e3901dcbed3355a712d2c93b369edde10"
+    },
+    {
+      "path": "state/db.py",
+      "sha256": "663ebab7281721a33bdf5b2532b18d563c3cc891f0522d412a6e918601ec593f"
+    }
+  ],
+  "entrypoint": "mcp_servers/rag_server.py",
+  "expires_at": "2027-02-16T06:55:27+00:00",
+  "issued_at": "2026-11-18T06:55:27+00:00",
+  "key_id": "dev-2026-11",
+  "manifest_version": 1,
+  "min_version_counter": 1,
+  "server_name": "hybrid-rag",
+  "server_version": "0.4.0",
+  "signature": "/mrxLJ5R6gMEkpGS3Jo54y9D4uWRZUz7khih45yfu95nnLqrA1bNjiesqrFFKXf/zxb8FhZUD+nAidQ7LS8kBw==",
+  "tenant_scoped": true,
+  "tools": [
+    {
+      "input_schema_sha256": "05bdd226cf78927b53b3c363e6b89dae3083a6c27ac926202e4889811affd552",
+      "name": "hybrid_retrieve",
+      "tier": "TIER_1_READ"
+    }
+  ],
+  "transport": "stdio"
+}

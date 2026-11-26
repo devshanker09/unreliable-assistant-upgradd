@@ -1,0 +1,95 @@
+[project]
+name = "unreliable-assistant"
+version = "0.1.0"
+description = "The Unreliable Assistant: enterprise-grade agentic RAG service (Milestone 1: project foundation)"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"   # Blueprint NFR-09 / design.md A-35
+dependencies = [
+    "fastapi>=0.115",
+    "starlette>=0.40",           # imported directly (api/errors.py); do not rely on it being transitive
+    "uvicorn[standard]>=0.30",
+    "pydantic>=2.7,<3",
+    "pydantic-settings>=2.3",
+    "httpx>=0.27",
+    "python-json-logger>=3.2",
+    "pluggy>=1.5",
+    "sqlalchemy>=2.0",
+    "alembic>=1.13",
+    "psycopg[binary]>=3.2",
+    "redis>=5.0",
+    "cryptography>=43",
+    "rfc8785>=0.1.4",
+    "mcp>=1.2,<2",
+    "faiss-cpu>=1.16.0",
+    "onnxruntime>=1.32.0",
+    "rank-bm25>=0.2.2",
+    "nltk>=3.10.4",
+    "numpy>=2.4.6",
+    "tokenizers>=0.21",
+    "huggingface-hub>=0.30",
+    "langgraph>=1.2.24",
+    "opentelemetry-sdk>=1.45.2",
+    "opentelemetry-exporter-otlp-proto-grpc>=1.45.2",
+    "prometheus-client>=0.26.0",
+    "streamlit>=1.67.0",
+    "pyyaml>=6.0.3",
+]
+
+[dependency-groups]
+export = [   # one-time model export tooling (reranker -> ONNX); not needed at runtime
+    "torch>=2.4",
+    "transformers>=4.45,<5",
+    "optimum[onnxruntime]>=1.23",
+    "onnx>=1.16",
+    "onnxconverter-common>=1.14",
+]
+dev = [
+    "pytest>=8.2",
+    "pytest-asyncio>=0.24",
+    "respx>=0.21",
+    "httpx2",            # required by starlette.testclient (newer Starlette)
+    "ruff>=0.6",
+    "jsonschema>=4.26.0",
+    "rfc3339-validator>=0.1.4",
+]
+
+[tool.uv]
+package = false          # application, not an installable library; packages live at the repo root
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+addopts = "-ra --strict-markers"
+markers = [
+    "live: calls the real OpenRouter API; opt-in with RUN_LIVE=1 (never part of the default run)",
+    "pg: needs the Compose PostgreSQL/Redis stack (sudo docker compose up -d --wait); skipped when it is not reachable",
+]
+filterwarnings = ["error"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+# design.md is locked (Gate 1): ruff must never reformat it (it formats code blocks in Markdown).
+# scripts/ is the Gate 2 diagram generator, not application code.
+extend-exclude = ["design.md", "*.md", "scripts", "docs", "corpus"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "ASYNC"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S105", "S106", "S608", "S311", "UP031", "E501"]  # E501: data tables in tests
+"plugins/injection_shield.py" = ["E501"]  # regex rule table
+"eval/build_golden.py" = ["E501"]  # question/answer templates
+"eval/redteam/build_prompts.py" = ["E501"]  # prompt tables
+"state/migrations/versions/*" = ["E501"]  # DDL strings
+"state/approvals.py" = ["S608"]  # f-strings interpolate only the constant _COLS column list
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

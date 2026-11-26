@@ -1,0 +1,21 @@
+# Secrets: never commit. Only a placeholder-valued .env.example may be tracked.
+.env
+.env.*
+!.env.example
+
+# Python / tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local data and private signing material
+indexes/
+*.pem
+*.key
+
+models/

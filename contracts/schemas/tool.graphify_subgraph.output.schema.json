@@ -1,0 +1,41 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "edges": {
+      "items": {
+        "maxItems": 2,
+        "minItems": 2,
+        "prefixItems": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "string"
+          }
+        ],
+        "type": "array"
+      },
+      "title": "Edges",
+      "type": "array"
+    },
+    "nodes": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Nodes",
+      "type": "array"
+    },
+    "token_estimate": {
+      "minimum": 0,
+      "title": "Token Estimate",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "nodes",
+    "edges",
+    "token_estimate"
+  ],
+  "title": "GraphifyOut",
+  "type": "object"
+}

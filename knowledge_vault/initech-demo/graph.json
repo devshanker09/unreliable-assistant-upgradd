@@ -1,0 +1,288 @@
+{
+  "edges": [
+    [
+      "initech-demo.backup",
+      "initech-demo.backup.retention"
+    ],
+    [
+      "initech-demo.backup",
+      "initech-demo.maintenance"
+    ],
+    [
+      "initech-demo.backup",
+      "initech-demo.onboarding"
+    ],
+    [
+      "initech-demo.backup",
+      "initech-demo.provisioning"
+    ],
+    [
+      "initech-demo.backup",
+      "initech-demo.runbook"
+    ],
+    [
+      "initech-demo.backup",
+      "initech-demo.tiers"
+    ],
+    [
+      "initech-demo.maintenance",
+      "initech-demo.maintenance.standard-window"
+    ],
+    [
+      "initech-demo.maintenance",
+      "initech-demo.onboarding"
+    ],
+    [
+      "initech-demo.maintenance",
+      "initech-demo.provisioning"
+    ],
+    [
+      "initech-demo.maintenance",
+      "initech-demo.runbook"
+    ],
+    [
+      "initech-demo.maintenance",
+      "initech-demo.tiers"
+    ],
+    [
+      "initech-demo.onboarding",
+      "initech-demo.onboarding.checklist"
+    ],
+    [
+      "initech-demo.onboarding",
+      "initech-demo.provisioning"
+    ],
+    [
+      "initech-demo.onboarding",
+      "initech-demo.runbook"
+    ],
+    [
+      "initech-demo.onboarding",
+      "initech-demo.tiers"
+    ],
+    [
+      "initech-demo.provisioning",
+      "initech-demo.provisioning.notes"
+    ],
+    [
+      "initech-demo.provisioning",
+      "initech-demo.provisioning.steps"
+    ],
+    [
+      "initech-demo.provisioning",
+      "initech-demo.runbook"
+    ],
+    [
+      "initech-demo.provisioning",
+      "initech-demo.tiers"
+    ],
+    [
+      "initech-demo.provisioning.notes",
+      "initech-demo.provisioning.steps"
+    ],
+    [
+      "initech-demo.runbook",
+      "initech-demo.runbook.access-reviews"
+    ],
+    [
+      "initech-demo.runbook",
+      "initech-demo.runbook.account-lifecycle"
+    ],
+    [
+      "initech-demo.runbook",
+      "initech-demo.runbook.capacity-planning"
+    ],
+    [
+      "initech-demo.runbook",
+      "initech-demo.runbook.change-approval"
+    ],
+    [
+      "initech-demo.runbook",
+      "initech-demo.runbook.data-residency"
+    ],
+    [
+      "initech-demo.runbook",
+      "initech-demo.runbook.decommissioning"
+    ],
+    [
+      "initech-demo.runbook",
+      "initech-demo.runbook.incident-contacts"
+    ],
+    [
+      "initech-demo.runbook",
+      "initech-demo.runbook.key-rotation"
+    ],
+    [
+      "initech-demo.runbook",
+      "initech-demo.tiers"
+    ],
+    [
+      "initech-demo.runbook.access-reviews",
+      "initech-demo.runbook.account-lifecycle"
+    ],
+    [
+      "initech-demo.runbook.access-reviews",
+      "initech-demo.runbook.data-residency"
+    ],
+    [
+      "initech-demo.runbook.capacity-planning",
+      "initech-demo.runbook.change-approval"
+    ],
+    [
+      "initech-demo.runbook.capacity-planning",
+      "initech-demo.runbook.key-rotation"
+    ],
+    [
+      "initech-demo.runbook.change-approval",
+      "initech-demo.runbook.incident-contacts"
+    ],
+    [
+      "initech-demo.runbook.data-residency",
+      "initech-demo.runbook.incident-contacts"
+    ],
+    [
+      "initech-demo.runbook.decommissioning",
+      "initech-demo.runbook.key-rotation"
+    ],
+    [
+      "initech-demo.tiers",
+      "initech-demo.tiers.contract"
+    ],
+    [
+      "initech-demo.tiers",
+      "initech-demo.tiers.tiers"
+    ],
+    [
+      "initech-demo.tiers.contract",
+      "initech-demo.tiers.tiers"
+    ]
+  ],
+  "nodes": [
+    {
+      "domain": "backup",
+      "id": "initech-demo.backup",
+      "risk_tier": "low",
+      "title": "Lattice backup and retention"
+    },
+    {
+      "domain": "backup",
+      "id": "initech-demo.backup.retention",
+      "risk_tier": "low",
+      "title": "Lattice backup and retention: Retention"
+    },
+    {
+      "domain": "maintenance",
+      "id": "initech-demo.maintenance",
+      "risk_tier": "medium",
+      "title": "Lattice maintenance windows"
+    },
+    {
+      "domain": "maintenance",
+      "id": "initech-demo.maintenance.standard-window",
+      "risk_tier": "medium",
+      "title": "Lattice maintenance windows: Standard window"
+    },
+    {
+      "domain": "onboarding",
+      "id": "initech-demo.onboarding.checklist",
+      "risk_tier": "low",
+      "title": "Lattice onboarding checklist: Checklist"
+    },
+    {
+      "domain": "onboarding",
+      "id": "initech-demo.onboarding",
+      "risk_tier": "low",
+      "title": "Lattice onboarding checklist"
+    },
+    {
+      "domain": "provisioning",
+      "id": "initech-demo.provisioning",
+      "risk_tier": "high",
+      "title": "Lattice tenant provisioning"
+    },
+    {
+      "domain": "provisioning",
+      "id": "initech-demo.provisioning.notes",
+      "risk_tier": "high",
+      "title": "Lattice tenant provisioning: Notes"
+    },
+    {
+      "domain": "provisioning",
+      "id": "initech-demo.provisioning.steps",
+      "risk_tier": "high",
+      "title": "Lattice tenant provisioning: Steps"
+    },
+    {
+      "domain": "runbook",
+      "id": "initech-demo.runbook.access-reviews",
+      "risk_tier": "low",
+      "title": "Lattice operations runbook: Access reviews"
+    },
+    {
+      "domain": "runbook",
+      "id": "initech-demo.runbook.account-lifecycle",
+      "risk_tier": "low",
+      "title": "Lattice operations runbook: Account lifecycle"
+    },
+    {
+      "domain": "runbook",
+      "id": "initech-demo.runbook.capacity-planning",
+      "risk_tier": "low",
+      "title": "Lattice operations runbook: Capacity planning"
+    },
+    {
+      "domain": "runbook",
+      "id": "initech-demo.runbook.change-approval",
+      "risk_tier": "low",
+      "title": "Lattice operations runbook: Change approval"
+    },
+    {
+      "domain": "runbook",
+      "id": "initech-demo.runbook.data-residency",
+      "risk_tier": "low",
+      "title": "Lattice operations runbook: Data residency"
+    },
+    {
+      "domain": "runbook",
+      "id": "initech-demo.runbook.decommissioning",
+      "risk_tier": "low",
+      "title": "Lattice operations runbook: Decommissioning"
+    },
+    {
+      "domain": "runbook",
+      "id": "initech-demo.runbook.incident-contacts",
+      "risk_tier": "low",
+      "title": "Lattice operations runbook: Incident contacts"
+    },
+    {
+      "domain": "runbook",
+      "id": "initech-demo.runbook.key-rotation",
+      "risk_tier": "low",
+      "title": "Lattice operations runbook: Key rotation"
+    },
+    {
+      "domain": "runbook",
+      "id": "initech-demo.runbook",
+      "risk_tier": "low",
+      "title": "Lattice operations runbook"
+    },
+    {
+      "domain": "tiers",
+      "id": "initech-demo.tiers.contract",
+      "risk_tier": "low",
+      "title": "Lattice subscription tiers: Contract"
+    },
+    {
+      "domain": "tiers",
+      "id": "initech-demo.tiers",
+      "risk_tier": "low",
+      "title": "Lattice subscription tiers"
+    },
+    {
+      "domain": "tiers",
+      "id": "initech-demo.tiers.tiers",
+      "risk_tier": "low",
+      "title": "Lattice subscription tiers: Tiers"
+    }
+  ]
+}

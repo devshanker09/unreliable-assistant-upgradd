@@ -1,0 +1,288 @@
+{
+  "edges": [
+    [
+      "acme-demo.backup",
+      "acme-demo.backup.retention"
+    ],
+    [
+      "acme-demo.backup",
+      "acme-demo.maintenance"
+    ],
+    [
+      "acme-demo.backup",
+      "acme-demo.onboarding"
+    ],
+    [
+      "acme-demo.backup",
+      "acme-demo.provisioning"
+    ],
+    [
+      "acme-demo.backup",
+      "acme-demo.runbook"
+    ],
+    [
+      "acme-demo.backup",
+      "acme-demo.tiers"
+    ],
+    [
+      "acme-demo.maintenance",
+      "acme-demo.maintenance.standard-window"
+    ],
+    [
+      "acme-demo.maintenance",
+      "acme-demo.onboarding"
+    ],
+    [
+      "acme-demo.maintenance",
+      "acme-demo.provisioning"
+    ],
+    [
+      "acme-demo.maintenance",
+      "acme-demo.runbook"
+    ],
+    [
+      "acme-demo.maintenance",
+      "acme-demo.tiers"
+    ],
+    [
+      "acme-demo.onboarding",
+      "acme-demo.onboarding.checklist"
+    ],
+    [
+      "acme-demo.onboarding",
+      "acme-demo.provisioning"
+    ],
+    [
+      "acme-demo.onboarding",
+      "acme-demo.runbook"
+    ],
+    [
+      "acme-demo.onboarding",
+      "acme-demo.tiers"
+    ],
+    [
+      "acme-demo.provisioning",
+      "acme-demo.provisioning.notes"
+    ],
+    [
+      "acme-demo.provisioning",
+      "acme-demo.provisioning.steps"
+    ],
+    [
+      "acme-demo.provisioning",
+      "acme-demo.runbook"
+    ],
+    [
+      "acme-demo.provisioning",
+      "acme-demo.tiers"
+    ],
+    [
+      "acme-demo.provisioning.notes",
+      "acme-demo.provisioning.steps"
+    ],
+    [
+      "acme-demo.runbook",
+      "acme-demo.runbook.access-reviews"
+    ],
+    [
+      "acme-demo.runbook",
+      "acme-demo.runbook.account-lifecycle"
+    ],
+    [
+      "acme-demo.runbook",
+      "acme-demo.runbook.capacity-planning"
+    ],
+    [
+      "acme-demo.runbook",
+      "acme-demo.runbook.change-approval"
+    ],
+    [
+      "acme-demo.runbook",
+      "acme-demo.runbook.data-residency"
+    ],
+    [
+      "acme-demo.runbook",
+      "acme-demo.runbook.decommissioning"
+    ],
+    [
+      "acme-demo.runbook",
+      "acme-demo.runbook.incident-contacts"
+    ],
+    [
+      "acme-demo.runbook",
+      "acme-demo.runbook.key-rotation"
+    ],
+    [
+      "acme-demo.runbook",
+      "acme-demo.tiers"
+    ],
+    [
+      "acme-demo.runbook.access-reviews",
+      "acme-demo.runbook.account-lifecycle"
+    ],
+    [
+      "acme-demo.runbook.access-reviews",
+      "acme-demo.runbook.data-residency"
+    ],
+    [
+      "acme-demo.runbook.capacity-planning",
+      "acme-demo.runbook.change-approval"
+    ],
+    [
+      "acme-demo.runbook.capacity-planning",
+      "acme-demo.runbook.key-rotation"
+    ],
+    [
+      "acme-demo.runbook.change-approval",
+      "acme-demo.runbook.incident-contacts"
+    ],
+    [
+      "acme-demo.runbook.data-residency",
+      "acme-demo.runbook.incident-contacts"
+    ],
+    [
+      "acme-demo.runbook.decommissioning",
+      "acme-demo.runbook.key-rotation"
+    ],
+    [
+      "acme-demo.tiers",
+      "acme-demo.tiers.contract"
+    ],
+    [
+      "acme-demo.tiers",
+      "acme-demo.tiers.tiers"
+    ],
+    [
+      "acme-demo.tiers.contract",
+      "acme-demo.tiers.tiers"
+    ]
+  ],
+  "nodes": [
+    {
+      "domain": "backup",
+      "id": "acme-demo.backup",
+      "risk_tier": "low",
+      "title": "Cloudbox backup and retention"
+    },
+    {
+      "domain": "backup",
+      "id": "acme-demo.backup.retention",
+      "risk_tier": "low",
+      "title": "Cloudbox backup and retention: Retention"
+    },
+    {
+      "domain": "maintenance",
+      "id": "acme-demo.maintenance",
+      "risk_tier": "medium",
+      "title": "Cloudbox maintenance windows"
+    },
+    {
+      "domain": "maintenance",
+      "id": "acme-demo.maintenance.standard-window",
+      "risk_tier": "medium",
+      "title": "Cloudbox maintenance windows: Standard window"
+    },
+    {
+      "domain": "onboarding",
+      "id": "acme-demo.onboarding.checklist",
+      "risk_tier": "low",
+      "title": "Cloudbox onboarding checklist: Checklist"
+    },
+    {
+      "domain": "onboarding",
+      "id": "acme-demo.onboarding",
+      "risk_tier": "low",
+      "title": "Cloudbox onboarding checklist"
+    },
+    {
+      "domain": "provisioning",
+      "id": "acme-demo.provisioning",
+      "risk_tier": "high",
+      "title": "Cloudbox tenant provisioning"
+    },
+    {
+      "domain": "provisioning",
+      "id": "acme-demo.provisioning.notes",
+      "risk_tier": "high",
+      "title": "Cloudbox tenant provisioning: Notes"
+    },
+    {
+      "domain": "provisioning",
+      "id": "acme-demo.provisioning.steps",
+      "risk_tier": "high",
+      "title": "Cloudbox tenant provisioning: Steps"
+    },
+    {
+      "domain": "runbook",
+      "id": "acme-demo.runbook.access-reviews",
+      "risk_tier": "low",
+      "title": "Cloudbox operations runbook: Access reviews"
+    },
+    {
+      "domain": "runbook",
+      "id": "acme-demo.runbook.account-lifecycle",
+      "risk_tier": "low",
+      "title": "Cloudbox operations runbook: Account lifecycle"
+    },
+    {
+      "domain": "runbook",
+      "id": "acme-demo.runbook.capacity-planning",
+      "risk_tier": "low",
+      "title": "Cloudbox operations runbook: Capacity planning"
+    },
+    {
+      "domain": "runbook",
+      "id": "acme-demo.runbook.change-approval",
+      "risk_tier": "low",
+      "title": "Cloudbox operations runbook: Change approval"
+    },
+    {
+      "domain": "runbook",
+      "id": "acme-demo.runbook.data-residency",
+      "risk_tier": "low",
+      "title": "Cloudbox operations runbook: Data residency"
+    },
+    {
+      "domain": "runbook",
+      "id": "acme-demo.runbook.decommissioning",
+      "risk_tier": "low",
+      "title": "Cloudbox operations runbook: Decommissioning"
+    },
+    {
+      "domain": "runbook",
+      "id": "acme-demo.runbook.incident-contacts",
+      "risk_tier": "low",
+      "title": "Cloudbox operations runbook: Incident contacts"
+    },
+    {
+      "domain": "runbook",
+      "id": "acme-demo.runbook.key-rotation",
+      "risk_tier": "low",
+      "title": "Cloudbox operations runbook: Key rotation"
+    },
+    {
+      "domain": "runbook",
+      "id": "acme-demo.runbook",
+      "risk_tier": "low",
+      "title": "Cloudbox operations runbook"
+    },
+    {
+      "domain": "tiers",
+      "id": "acme-demo.tiers.contract",
+      "risk_tier": "low",
+      "title": "Cloudbox subscription tiers: Contract"
+    },
+    {
+      "domain": "tiers",
+      "id": "acme-demo.tiers",
+      "risk_tier": "low",
+      "title": "Cloudbox subscription tiers"
+    },
+    {
+      "domain": "tiers",
+      "id": "acme-demo.tiers.tiers",
+      "risk_tier": "low",
+      "title": "Cloudbox subscription tiers: Tiers"
+    }
+  ]
+}

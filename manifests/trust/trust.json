@@ -1,0 +1,15 @@
+{
+  "keys": [
+    {
+      "key_id": "dev-2026-11",
+      "not_after": "2027-11-18T06:20:01+00:00",
+      "not_before": "2026-11-18T05:20:01+00:00",
+      "public_key_b64": "BEtOUagXJXtM1rI+qQvFCYoBaQNKahL1cQIMt8nSbDg=",
+      "role": "dev"
+    }
+  ],
+  "min_version_counter": {
+    "hybrid-rag": 1,
+    "state-store": 1
+  }
+}

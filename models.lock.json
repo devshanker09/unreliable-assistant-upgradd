@@ -1,0 +1,45 @@
+{
+  "bge-large-en-v1.5": {
+    "derived": {
+      "files": {
+        "onnx/model.fp16.onnx": "37acb9cad8932385f6617d83877e14eabd35beb57befdf76758391935d350e15"
+      },
+      "source_revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+      "tool": "onnxruntime fp16"
+    },
+    "files": {
+      "1_Pooling/config.json": "e54c164a07274f2eb45bb724f54a79d1efcc90c41573887cd9a29aeee0597352",
+      "config.json": "446712fac367857b4b1302762fe1cd7bfa8b3c4b77b4dc5d77c4025407660896",
+      "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+      "onnx/model.onnx": "69ed3f810d3b6d13f70dff9ca89966f39c0a0e877fb88211be7bcc070df2a2ce",
+      "sentence_bert_config.json": "84e39fda68ccbff05bfa723ae9c0e70e23e2ec373b76e0f8c6e71af72a693cbf",
+      "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+      "tokenizer_config.json": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    "repo": "BAAI/bge-large-en-v1.5",
+    "revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09"
+  },
+  "bge-reranker-v2-m3": {
+    "derived": {
+      "files": {
+        "onnx/model.fp16.onnx": "7c4c926a7575dd7c838d730dbf377ad3ac8c2bb43a8f33f25d617ade1b9b740a",
+        "onnx/model.fp32.onnx": "37135fdfaa9875d46b9a209623d9b89f01271e6d17c6755578a5eaebbd6666d2",
+        "onnx/model.fp32.onnx.data": "2f17f314b7947fb5003d04127d5f2d421fe8f2af5fc330b5ccb36882e73165bd"
+      },
+      "source_revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+      "tool": "torch.onnx opset17 + onnxruntime fp16"
+    },
+    "files": {
+      "config.json": "13dcd6c31d9fec9d1d8e158702072f62d7fa7d312a64b9fe057bec9a08cfe41a",
+      "model.safetensors": "d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286",
+      "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "special_tokens_map.json": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+      "tokenizer.json": "69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15",
+      "tokenizer_config.json": "7e4c1cc848840aeccdd763458c18dd525eb0f795c992e00ebe9c28554e7db2d4"
+    },
+    "repo": "BAAI/bge-reranker-v2-m3",
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+  }
+}

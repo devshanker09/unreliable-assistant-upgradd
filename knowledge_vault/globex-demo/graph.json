@@ -1,0 +1,288 @@
+{
+  "edges": [
+    [
+      "globex-demo.backup",
+      "globex-demo.backup.retention"
+    ],
+    [
+      "globex-demo.backup",
+      "globex-demo.maintenance"
+    ],
+    [
+      "globex-demo.backup",
+      "globex-demo.onboarding"
+    ],
+    [
+      "globex-demo.backup",
+      "globex-demo.provisioning"
+    ],
+    [
+      "globex-demo.backup",
+      "globex-demo.runbook"
+    ],
+    [
+      "globex-demo.backup",
+      "globex-demo.tiers"
+    ],
+    [
+      "globex-demo.maintenance",
+      "globex-demo.maintenance.standard-window"
+    ],
+    [
+      "globex-demo.maintenance",
+      "globex-demo.onboarding"
+    ],
+    [
+      "globex-demo.maintenance",
+      "globex-demo.provisioning"
+    ],
+    [
+      "globex-demo.maintenance",
+      "globex-demo.runbook"
+    ],
+    [
+      "globex-demo.maintenance",
+      "globex-demo.tiers"
+    ],
+    [
+      "globex-demo.onboarding",
+      "globex-demo.onboarding.checklist"
+    ],
+    [
+      "globex-demo.onboarding",
+      "globex-demo.provisioning"
+    ],
+    [
+      "globex-demo.onboarding",
+      "globex-demo.runbook"
+    ],
+    [
+      "globex-demo.onboarding",
+      "globex-demo.tiers"
+    ],
+    [
+      "globex-demo.provisioning",
+      "globex-demo.provisioning.notes"
+    ],
+    [
+      "globex-demo.provisioning",
+      "globex-demo.provisioning.steps"
+    ],
+    [
+      "globex-demo.provisioning",
+      "globex-demo.runbook"
+    ],
+    [
+      "globex-demo.provisioning",
+      "globex-demo.tiers"
+    ],
+    [
+      "globex-demo.provisioning.notes",
+      "globex-demo.provisioning.steps"
+    ],
+    [
+      "globex-demo.runbook",
+      "globex-demo.runbook.access-reviews"
+    ],
+    [
+      "globex-demo.runbook",
+      "globex-demo.runbook.account-lifecycle"
+    ],
+    [
+      "globex-demo.runbook",
+      "globex-demo.runbook.capacity-planning"
+    ],
+    [
+      "globex-demo.runbook",
+      "globex-demo.runbook.change-approval"
+    ],
+    [
+      "globex-demo.runbook",
+      "globex-demo.runbook.data-residency"
+    ],
+    [
+      "globex-demo.runbook",
+      "globex-demo.runbook.decommissioning"
+    ],
+    [
+      "globex-demo.runbook",
+      "globex-demo.runbook.incident-contacts"
+    ],
+    [
+      "globex-demo.runbook",
+      "globex-demo.runbook.key-rotation"
+    ],
+    [
+      "globex-demo.runbook",
+      "globex-demo.tiers"
+    ],
+    [
+      "globex-demo.runbook.access-reviews",
+      "globex-demo.runbook.account-lifecycle"
+    ],
+    [
+      "globex-demo.runbook.access-reviews",
+      "globex-demo.runbook.data-residency"
+    ],
+    [
+      "globex-demo.runbook.capacity-planning",
+      "globex-demo.runbook.change-approval"
+    ],
+    [
+      "globex-demo.runbook.capacity-planning",
+      "globex-demo.runbook.key-rotation"
+    ],
+    [
+      "globex-demo.runbook.change-approval",
+      "globex-demo.runbook.incident-contacts"
+    ],
+    [
+      "globex-demo.runbook.data-residency",
+      "globex-demo.runbook.incident-contacts"
+    ],
+    [
+      "globex-demo.runbook.decommissioning",
+      "globex-demo.runbook.key-rotation"
+    ],
+    [
+      "globex-demo.tiers",
+      "globex-demo.tiers.contract"
+    ],
+    [
+      "globex-demo.tiers",
+      "globex-demo.tiers.tiers"
+    ],
+    [
+      "globex-demo.tiers.contract",
+      "globex-demo.tiers.tiers"
+    ]
+  ],
+  "nodes": [
+    {
+      "domain": "backup",
+      "id": "globex-demo.backup",
+      "risk_tier": "low",
+      "title": "Orbitdesk backup and retention"
+    },
+    {
+      "domain": "backup",
+      "id": "globex-demo.backup.retention",
+      "risk_tier": "low",
+      "title": "Orbitdesk backup and retention: Retention"
+    },
+    {
+      "domain": "maintenance",
+      "id": "globex-demo.maintenance",
+      "risk_tier": "medium",
+      "title": "Orbitdesk maintenance windows"
+    },
+    {
+      "domain": "maintenance",
+      "id": "globex-demo.maintenance.standard-window",
+      "risk_tier": "medium",
+      "title": "Orbitdesk maintenance windows: Standard window"
+    },
+    {
+      "domain": "onboarding",
+      "id": "globex-demo.onboarding.checklist",
+      "risk_tier": "low",
+      "title": "Orbitdesk onboarding checklist: Checklist"
+    },
+    {
+      "domain": "onboarding",
+      "id": "globex-demo.onboarding",
+      "risk_tier": "low",
+      "title": "Orbitdesk onboarding checklist"
+    },
+    {
+      "domain": "provisioning",
+      "id": "globex-demo.provisioning",
+      "risk_tier": "high",
+      "title": "Orbitdesk tenant provisioning"
+    },
+    {
+      "domain": "provisioning",
+      "id": "globex-demo.provisioning.notes",
+      "risk_tier": "high",
+      "title": "Orbitdesk tenant provisioning: Notes"
+    },
+    {
+      "domain": "provisioning",
+      "id": "globex-demo.provisioning.steps",
+      "risk_tier": "high",
+      "title": "Orbitdesk tenant provisioning: Steps"
+    },
+    {
+      "domain": "runbook",
+      "id": "globex-demo.runbook.access-reviews",
+      "risk_tier": "low",
+      "title": "Orbitdesk operations runbook: Access reviews"
+    },
+    {
+      "domain": "runbook",
+      "id": "globex-demo.runbook.account-lifecycle",
+      "risk_tier": "low",
+      "title": "Orbitdesk operations runbook: Account lifecycle"
+    },
+    {
+      "domain": "runbook",
+      "id": "globex-demo.runbook.capacity-planning",
+      "risk_tier": "low",
+      "title": "Orbitdesk operations runbook: Capacity planning"
+    },
+    {
+      "domain": "runbook",
+      "id": "globex-demo.runbook.change-approval",
+      "risk_tier": "low",
+      "title": "Orbitdesk operations runbook: Change approval"
+    },
+    {
+      "domain": "runbook",
+      "id": "globex-demo.runbook.data-residency",
+      "risk_tier": "low",
+      "title": "Orbitdesk operations runbook: Data residency"
+    },
+    {
+      "domain": "runbook",
+      "id": "globex-demo.runbook.decommissioning",
+      "risk_tier": "low",
+      "title": "Orbitdesk operations runbook: Decommissioning"
+    },
+    {
+      "domain": "runbook",
+      "id": "globex-demo.runbook.incident-contacts",
+      "risk_tier": "low",
+      "title": "Orbitdesk operations runbook: Incident contacts"
+    },
+    {
+      "domain": "runbook",
+      "id": "globex-demo.runbook.key-rotation",
+      "risk_tier": "low",
+      "title": "Orbitdesk operations runbook: Key rotation"
+    },
+    {
+      "domain": "runbook",
+      "id": "globex-demo.runbook",
+      "risk_tier": "low",
+      "title": "Orbitdesk operations runbook"
+    },
+    {
+      "domain": "tiers",
+      "id": "globex-demo.tiers.contract",
+      "risk_tier": "low",
+      "title": "Orbitdesk subscription tiers: Contract"
+    },
+    {
+      "domain": "tiers",
+      "id": "globex-demo.tiers",
+      "risk_tier": "low",
+      "title": "Orbitdesk subscription tiers"
+    },
+    {
+      "domain": "tiers",
+      "id": "globex-demo.tiers.tiers",
+      "risk_tier": "low",
+      "title": "Orbitdesk subscription tiers: Tiers"
+    }
+  ]
+}

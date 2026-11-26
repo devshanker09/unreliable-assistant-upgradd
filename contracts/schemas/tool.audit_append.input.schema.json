@@ -1,0 +1,26 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "event_type": {
+      "title": "Event Type",
+      "type": "string"
+    },
+    "payload_digest": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Payload Digest",
+      "type": "string"
+    },
+    "tenant_id": {
+      "pattern": "^[A-Za-z0-9_-]{1,64}$",
+      "title": "Tenant Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "tenant_id",
+    "event_type",
+    "payload_digest"
+  ],
+  "title": "AuditAppendIn",
+  "type": "object"
+}

@@ -1,0 +1,109 @@
+{
+  "$defs": {
+    "Chunk": {
+      "additionalProperties": false,
+      "properties": {
+        "bm25_score": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Bm25 Score"
+        },
+        "chunk_id": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Chunk Id",
+          "type": "string"
+        },
+        "cosine": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Cosine"
+        },
+        "rerank_score": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Rerank Score",
+          "type": "number"
+        },
+        "rrf_score": {
+          "title": "Rrf Score",
+          "type": "number"
+        },
+        "source_id": {
+          "title": "Source Id",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "chunk_id",
+        "text",
+        "source_id",
+        "bm25_score",
+        "cosine",
+        "rrf_score",
+        "rerank_score"
+      ],
+      "title": "Chunk",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "abstain": {
+      "title": "Abstain",
+      "type": "boolean"
+    },
+    "chunks": {
+      "items": {
+        "$ref": "#/$defs/Chunk"
+      },
+      "maxItems": 4,
+      "title": "Chunks",
+      "type": "array"
+    },
+    "stage_ms": {
+      "additionalProperties": {
+        "type": "number"
+      },
+      "propertyNames": {
+        "enum": [
+          "bm25",
+          "dense",
+          "rrf",
+          "rerank"
+        ]
+      },
+      "title": "Stage Ms",
+      "type": "object"
+    },
+    "top_score": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Top Score",
+      "type": "number"
+    }
+  },
+  "required": [
+    "chunks",
+    "top_score",
+    "abstain",
+    "stage_ms"
+  ],
+  "title": "HybridRetrieveOut",
+  "type": "object"
+}

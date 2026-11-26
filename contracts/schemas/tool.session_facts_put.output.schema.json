@@ -1,0 +1,14 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "stored": {
+      "title": "Stored",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "stored"
+  ],
+  "title": "SessionFactsPutOut",
+  "type": "object"
+}

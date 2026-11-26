@@ -1,0 +1,52 @@
+{
+  "$defs": {
+    "SessionFact": {
+      "additionalProperties": false,
+      "properties": {
+        "key": {
+          "title": "Key",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "tenant_id": {
+          "pattern": "^[A-Za-z0-9_-]{1,64}$",
+          "title": "Tenant Id",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value",
+          "type": "string"
+        },
+        "verified_at": {
+          "format": "date-time",
+          "title": "Verified At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "session_id",
+        "tenant_id",
+        "key",
+        "value",
+        "verified_at"
+      ],
+      "title": "SessionFact",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "fact": {
+      "$ref": "#/$defs/SessionFact"
+    }
+  },
+  "required": [
+    "fact"
+  ],
+  "title": "SessionFactsPutIn",
+  "type": "object"
+}
